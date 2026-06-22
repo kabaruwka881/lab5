@@ -1,0 +1,85 @@
+th, tr, td {
+  border: 1px solid black;
+  padding: 10px;
+}
+
+th {
+  background-color: lightgray;
+}
+
+h3 {
+  margin: 30px 0 15px;
+  text-align: center;
+}
+
+* {
+  margin: 0 10px 0px 10px;
+}
+
+span:hover {
+  color: red;
+  font-weight: bold;
+  transform: scale(1.5);
+}
+
+span {
+  display: inline-block;
+}
+
+.active-page {
+  color: red;
+  font-weight: bold;
+}
+
+.filter-form,
+.chart-form {
+  margin: 10px auto;
+  text-align: left;
+}
+
+.filter-form p,
+.chart-form p,
+.chart-form div {
+  margin: 0 0 12px;
+}
+
+.filter-form label {
+  display: inline-block;
+  width: 90px;
+}
+
+.filter-actions {
+  margin-top: 10px;
+}
+
+.filter-form button,
+.chart-form button {
+  margin-right: 8px;
+}
+
+.pagination {
+  margin-top: 10px;
+}
+
+.show {
+  display: table-row;
+}
+
+.hide {
+  display: none;
+}
+
+svg {
+ width: 800px;
+ height: 400px;
+}
+
+svg path, line {
+ fill: none;
+ stroke: black;
+ width: 1px;
+}
+
+svg text {
+ font: 8px Verdana;
+}
